@@ -1,0 +1,41 @@
+id,data,loja,produto,qtd,valor
+1001,2026-03-02,Recife,Arroz 5kg,3,27.00
+1002,2026-03-03,Natal,Café 500g,4,24.00
+1003,2026-03-04,João Pessoa,Café 500g,5,115.00
+1004,2026-03-05,Caruaru,Sabão em pó,6,120.00
+1005,2026-03-06,Recife,Sabão em pó,1,17.00
+1006,2026-03-07,Natal,Feijão 1kg,2,28.00
+1007,2026-03-08,João Pessoa,Arroz 5kg,3,33.00
+1008,2026-03-09,Caruaru,Café 500g,4,32.00
+1009,2026-03-10,Recife,Café 500g,5,25.00
+1010,2026-03-11,Natal,Sabão em pó,6,132.00
+1011,2026-03-12,João Pessoa,Sabão em pó,1,19.00
+1012,2026-03-13,Caruaru,Feijão 1kg,2,32.00
+1013,2026-03-14,Recife,Feijão 1kg,3,39.00
+1014,2026-03-15,Natal,Leite 1L,4,40.00
+1015,2026-03-16,João Pessoa,Café 500g,5,35.00
+1016,2026-03-17,Caruaru,Sabão em pó,6,144.00
+1017,2026-03-18,Recife,Sabão em pó,1,21.00
+1018,2026-03-19,Natal,Feijão 1kg,2,36.00
+1019,2026-03-20,João Pessoa,Feijão 1kg,3,45.00
+1020,2026-03-21,Caruaru,Leite 1L,4,48.00
+1021,2026-03-22,Recife,Leite 1L,5,45.00
+1022,2026-03-23,Natal,Arroz 5kg,6,36.00
+1023,2026-03-24,João Pessoa,Sabão em pó,1,23.00
+1024,2026-03-25,Caruaru,Feijão 1kg,2,40.00
+1025,2026-03-26,Recife,Feijão 1kg,3,51.00
+1026,2026-03-27,Natal,Leite 1L,4,56.00
+1027,2026-03-28,João Pessoa,Leite 1L,5,55.00
+1028,2026-03-01,Caruaru,Arroz 5kg,6,48.00
+1029,2026-03-02,Recife,Arroz 5kg,1,5.00
+1030,2026-03-03,Natal,Café 500g,2,44.00
+1031,2026-03-04,João Pessoa,Feijão 1kg,3,57.00
+1032,2026-03-05,Caruaru,Leite 1L,4,64.00
+1033,2026-03-06,Recife,Leite 1L,5,65.00
+1034,2026-03-07,Natal,Arroz 5kg,6,60.00
+1035,2026-03-08,João Pessoa,Arroz 5kg,1,7.00
+1036,2026-03-09,Caruaru,Café 500g,2,48.00
+1037,2026-03-10,Recife,Café 500g,3,63.00
+1038,2026-03-11,Natal,Sabão em pó,4,72.00
+1039,2026-03-12,João Pessoa,Leite 1L,5,75.00
+1040,2026-03-13,Caruaru,Arroz 5kg,6,72.00
