@@ -1,1 +1,1 @@
-limpeza.py
+uf=MG
